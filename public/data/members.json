@@ -176,7 +176,7 @@
       "id": "member-25",
       "name": "神聖天禮帝國",
       "url": "https://zh.micronations.wiki/wiki/%E7%A5%9E%E8%81%96%E5%A4%A9%E7%A6%AE%E5%B8%9D%E5%9C%8B",
-      "icon": "https://cdn.micro.wiki/zh/thumb/c/c5/Flag_of_HTR.svg/40px-Flag_of_HTR.svg.png",
+      "icon": "https://cdn.micro.wiki/zh/thumb/c/ca/Flagge_Heiliges_Theodorisches_Reich.svg/40px-Flagge_Heiliges_Theodorisches_Reich.svg.png",
       "iconAlt": "神聖天禮帝國圖標"
     },
     {
@@ -278,7 +278,7 @@
       "iconAlt": "內斯庫澈共和國圖標"
     }
   ],
-  "syncedAt": "2026-11-16T06:25:31.976Z",
+  "syncedAt": "2026-11-23T07:34:51.366Z",
   "fetchMethod": "article-html",
   "syncSchedule": "weekly"
 }
